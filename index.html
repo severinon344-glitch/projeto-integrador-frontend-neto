@@ -24,11 +24,17 @@
             Gigantes do Brasil
         </a>
 
-        <button class="menu-hamburguer" type="button" aria-label="Abrir menu de navegação" aria-expanded="false">
-            ☰
-        </button>
+        <button
+    class="menu-hamburguer"
+    type="button"
+    aria-label="Abrir menu de navegação"
+    aria-expanded="false"
+    aria-controls="menuPrincipal"
+>
+    ☰
+</button>
 
-        <ul class="menu-navegacao">
+        <ul class="menu-navegacao" id="menuPrincipal">
             <li><a href="#cabecalho-principal" class="ativo">Início</a></li>
 
             <li class="dropdown">
@@ -163,9 +169,30 @@
                 nas principais competições nacionais e internacionais.
             </p>
 
+            <div class="filtro-ranking">
+    <label for="buscaClube">Buscar clube:</label>
+    <input
+        type="search"
+        id="buscaClube"
+        placeholder="Digite o nome do clube"
+    >
+    <button type="button" id="btnFavoritos" aria-pressed="false">
+    Mostrar apenas favoritos
+</button>
+</div>
             <div id="resumoTitulos"></div>
 
+<p id="resumoBusca" aria-live="polite"></p>
+
             <div id="resultado"></div>
+            <form id="formAdicionarClube">
+    <h3>Adicionar clube ao ranking</h3>
+
+    <label for="nomeNovoClube">Nome do clube:</label>
+    <input type="text" id="nomeNovoClube" required>
+
+    <button type="submit">Adicionar clube</button>
+</form>
         </section>
         <section id="contato">
             <h2>Pesquisa sobre futebol brasileiro</h2>
@@ -186,7 +213,7 @@
 
                     <p>
                         <label for="email">Seu e-mail:</label>
-                        <input type="email" id="email" name="email" required>
+                        <input type="email" id="email" name="email" autocomplete="email" required>
                     </p>
 
                     <p>
