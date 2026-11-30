@@ -41,18 +41,40 @@ O projeto também tem como objetivo aplicar os conhecimentos adquiridos durante 
 - Formulário de pesquisa sobre futebol brasileiro.
 - Menu de navegação responsivo.
 
+## Capturas de tela
+
+### Desktop
+
+![Página em desktop](assets/images/print-desktop.png)
+
+### Celular
+
+![Página em celular](assets/images/print-celular.png)
+
 ## Estrutura do projeto
 
-- `index.html` — estrutura principal do site.
-- `css/reset.css` — padronização dos estilos iniciais.
-- `css/style.css` — estilização e responsividade.
-- `js/grafico.js` — construção do gráfico.
-- `js/navegacao.js` — controle da navegação.
-- `js/logica.js` — aplicação da lógica de programação.
-- `js/script.js` — ranking, manipulação do DOM e eventos.
-- `assets/images/` — armazenamento das imagens.
-- `README.md` — documentação do projeto.
-- `assets/videos/` — armazenamento dos vídeos.
+```text
+projeto-integrador-frontend-neto/
+├── index.html
+├── README.md
+├── css/
+│   ├── reset.css
+│   └── style.css
+├── js/
+│   ├── grafico.js
+│   ├── navegacao.js
+│   ├── logica.js
+│   └── script.js
+└── assets/
+    ├── images/
+    │   ├── Corinthians_Club_World_Cup_2012.jpg
+    │   ├── flamengo-poster.jpg
+    │   ├── print-desktop.png
+    │   └── print-celular.png
+    └── videos/
+        ├── flamengo-estadio.mp4
+        └── flamengo-estadio.webm
+```
 
 ## Como executar o projeto
 
@@ -146,3 +168,46 @@ O desenvolvimento foi realizado de forma progressiva, utilizando branches, commi
 Atividades práticas concluídas.
 
 Projeto desenvolvido durante o Projeto Integrador de Front-end — 2026.
+
+## Mapa dos requisitos da entrega final
+
+| Requisito | Arquivo e seção |
+|---|---|
+| 2.1 — Nome e visibilidade do repositório | GitHub: projeto-integrador-frontend-neto; configurações de visibilidade |
+| Estrutura de pastas | README, seção Estrutura do projeto |
+| Caminhos relativos | `index.html`, links CSS, scripts e mídia; conferir Network após publicação |
+| Conventional Commits, branches e PRs | Histórico de commits e Pull Requests no GitHub |
+| Versão final na main | Branch main após merge da revisão |
+| README completo | Este arquivo |
+| 2.2 — HTML5 | `index.html`, DOCTYPE e head |
+| Conteúdo básico | `index.html`, cabeçalho, #clubes, #mundiais e seção Corinthians |
+| Semântica | `index.html`, header, nav, main, sections e footer |
+| Formulário e validação | `index.html`, #contato, fieldset, legend, labels, required e min/max |
+| Mídia | `index.html`, seção Flamengo em campo, video, poster, preload e dois sources; track não incluído |
+| SVG e Canvas | `index.html`, #clubes e #graficoTitulos; `js/grafico.js`; `css/style.css`, regras svg e canvas |
+| 2.3 — Reset e box-sizing | `css/reset.css`, seletor universal e pseudo-elementos; links no head |
+| Variáveis CSS | `css/style.css`, :root |
+| Classes, ID e combinadores | `css/style.css`, .card, .destaque, .botao, #cabecalho-principal e header h1 |
+| Box model | `css/style.css`, header e section |
+| Estados dos links | `css/style.css`, bloco LoVe/HAte |
+| Tabela e lista | `css/style.css`, section ul, table, th e td |
+| Fontes em rem | `css/style.css`, comentário inicial e declarações font-size |
+| Navbar, dropdown e hambúrguer | `css/style.css`, .navbar, .menu-navegacao, .ativo, .dropdown e .menu-hamburguer; `js/navegacao.js` |
+| Grid, pseudo-classe e transform | `css/style.css`, .grade-clubes, :nth-child e .card-ranking:hover |
+| Responsividade | `css/style.css`, media queries, img, svg, canvas e video |
+| 2.4 — Array de objetos | `js/logica.js`, clubesAnalisados; `js/script.js`, clubesDom |
+| Lógica e planejamento | `js/logica.js`, comentário inicial e analisarTitulos (if/else, switch, for...of, acumulador e while) |
+| Funções e escopo | `js/script.js`, calcularTotalTitulos, classificarClube e alternarFavorito (Number e const local); `js/logica.js`, analisarTitulos |
+| Arrays e DOM | `js/script.js`, desenhar (map/filter), atualizarResumo (reduce) e criarCardClube (createElement, textContent e classes) |
+| Eventos e teclado | `js/navegacao.js`, alternarMenu e fecharMenuComEscape; `js/script.js`, alternarFavorito e filtrarFavoritos |
+| Delegação e inclusão dinâmica | `js/script.js`, listener de resultadoRanking, alternarFavorito e adicionarClube |
+| Busca e resumo dinâmico | `js/script.js`, pesquisarClubes, desenhar e atualizarResumo; `index.html`, #resumoBusca com aria-live |
+| Segurança do DOM | `js/script.js`, criarCardClube e adicionarClube, sem innerHTML para entrada do usuário |
+| Scripts com defer | `index.html`, quatro scripts ao final do body, com nomes globais distintos |
+| Console sem erros | Teste no navegador após publicação da revisão |
+
+## Autor
+
+- Nome: Severino Simão de Sousa Neto
+- RGM: 48902811
+- Curso: Superior de Tecnologia em Análise e Desenvolvimento de Sistemas

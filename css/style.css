@@ -557,3 +557,8 @@ iframe {
     aspect-ratio: 16 / 9;
     height: auto;
 }
+/* Responsividade do troféu e contraste do rodapé */
+svg { max-width: 100%; height: auto; }
+footer { color: var(--cor-branca); padding: 1rem; }
+footer a:link, footer a:visited { color: var(--cor-secundaria); }
+a:focus-visible { outline: 2px solid var(--cor-secundaria); outline-offset: 3px; }
